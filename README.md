@@ -1,3 +1,3 @@
 # Baby dashboard — test build
 
-Built from the `redesign` branch of [baby-dashboard-](https://github.com/miketava/baby-dashboard-) (52a7011). Do not edit here: changes are made on that branch and copied over.
+Built from the `redesign` branch of [baby-dashboard-](https://github.com/miketava/baby-dashboard-) (6199955). Do not edit here: changes are made on that branch and copied over.
